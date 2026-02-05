@@ -3,7 +3,7 @@
 ## Project Overview
 This project applies machine learning techniques to predict the quality of Vinho Verde white wines based on their physicochemical properties. Using a dataset of 4,898 wine samples, the goal was to determine if chemical features—such as acidity, sugar content, and alcohol levels—could reliably predict subjective quality ratings.
 
-As a Master's student in Business Analytics specializing in the FMCG sector, this project complements my broader research into value-based pricing. While my Master's Thesis focuses on unstructured text data, this repository demonstrates my capability to handle structured datasets and build predictive classification models that outperform baseline benchmarks.
+As a Master's student in Business Analytics, this project complements my broader research into value-based pricing. While my Master's Thesis focuses on unstructured text data, this repository demonstrates my capability to handle structured datasets and build predictive classification models that outperform baseline benchmarks.
 
 ## Business Context and Value
 For wine suppliers, quality assessment is traditionally time-consuming and subjective. Automating this process using data offers tangible business value:
